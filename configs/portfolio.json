@@ -1,0 +1,30 @@
+{
+  "total_capital_usd": 50000,
+  "chains": ["sol", "bnb", "eth"],
+  "allocation": {
+    "meme_coins": {
+      "usd": 12500,
+      "max_positions": 8,
+      "min_entry_score": 70
+    },
+    "alpha_signals": {
+      "usd": 17500,
+      "max_positions": 10,
+      "min_entry_score": 65
+    },
+    "bluechip_signals": {
+      "usd": 15000,
+      "max_positions": 5,
+      "min_entry_score": 60
+    },
+    "reserve": {
+      "usd": 5000
+    }
+  },
+  "risk_management": {
+    "max_drawdown_pct": 0.15,
+    "daily_loss_limit_pct": 0.05,
+    "auto_stop_loss_enabled": true,
+    "trailing_stop_pct": 0.10
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "kol_list": [
+    {
+      "id": "kol_001",
+      "name": "DiamondHand-001",
+      "address": "BA36AnwpTfKeqNhExVUFFbzUAQTyKYvJrEokKJqVCTPi",
+      "chain": "sol",
+      "style": "diamond_hand",
+      "score": 60.8,
+      "description": "钻石手 - 长期持有，稳定盈利",
+      "max_position_usd": 3000,
+      "risk_level": "low",
+      "typical_entry": "pump.fun/meme",
+      "avg_holding_hours": 168
+    },
+    {
+      "id": "kol_002",
+      "name": "DiamondHand-002",
+      "address": "DrnuP46qcf7b7utTY9Esm46SwkTFhYu4TrtRGTyvkE67",
+      "chain": "sol",
+      "style": "diamond_hand",
+      "score": 62.0,
+      "description": "钻石手 - 长期持有，稳定盈利",
+      "max_position_usd": 3000,
+      "risk_level": "low",
+      "typical_entry": "pump.fun/meme",
+      "avg_holding_hours": 168
+    },
+    {
+      "id": "kol_003",
+      "name": "AlphaHunter-001",
+      "address": "AvQuWcqAVnoqRZm6a8XaN9vQfXHNTiJhTSpt6AuX4rGz",
+      "chain": "sol",
+      "style": "early_alpha_hunter",
+      "score": 65.0,
+      "description": "早期Alpha猎人 - 擅长发现潜力币",
+      "max_position_usd": 2500,
+      "risk_level": "medium",
+      "typical_entry": "pump.fun新币",
+      "avg_holding_hours": 72
+    },
+    {
+      "id": "kol_004",
+      "name": "AlphaHunter-002",
+      "address": "C4VC2yeHWbSFwUNQ9DPMzxNCfvgptAb6k2vLjo1zJTgV",
+      "chain": "sol",
+      "style": "early_alpha_hunter",
+      "score": 63.0,
+      "description": "早期Alpha猎人 - 11个代币被追踪",
+      "max_position_usd": 2500,
+      "risk_level": "medium",
+      "typical_entry": "pump.fun新币",
+      "avg_holding_hours": 72
+    },
+    {
+      "id": "kol_005",
+      "name": "WhalePlayer-001",
+      "address": "STorreSu8X6yPLmiEScNHSGDinqV7j84hWjmvH9SPwkX",
+      "chain": "sol",
+      "style": "whale_player",
+      "score": 64.5,
+      "description": "鲸鱼玩家 - 大资金量，总买入4044 SOL",
+      "max_position_usd": 5000,
+      "risk_level": "medium",
+      "typical_entry": "所有类型",
+      "avg_holding_hours": 120
+    },
+    {
+      "id": "kol_006",
+      "name": "WhalePlayer-002",
+      "address": "7XPu5j9LPRi9CythzNeC8EDbSHounnFY6tD7duJrqbKz",
+      "chain": "sol",
+      "style": "whale_player",
+      "score": 63.5,
+      "description": "鲸鱼玩家 - 大资金量，总买入4136 SOL，63笔订单",
+      "max_position_usd": 5000,
+      "risk_level": "medium",
+      "typical_entry": "所有类型",
+      "avg_holding_hours": 96
+    },
+    {
+      "id": "kol_007",
+      "name": "WhalePlayer-003",
+      "address": "CvRw2LQ8cJasvtKGXhhjCWAu1r2U5jpTjm2DuBVFrEjf",
+      "chain": "sol",
+      "style": "whale_player",
+      "score": 62.8,
+      "description": "鲸鱼玩家 - 总买入3821 SOL，62笔订单",
+      "max_position_usd": 5000,
+      "risk_level": "medium",
+      "typical_entry": "所有类型",
+      "avg_holding_hours": 96
+    },
+    {
+      "id": "kol_008",
+      "name": "MemeSniper-001",
+      "address": "F7RV6aBWfniixoFkQNWmRwznDj2vae2XbusFfvMMjtbE",
+      "chain": "sol",
+      "style": "meme_sniper",
+      "score": 57.8,
+      "description": "Meme狙击手 - 专门狙击Meme币，快进快出",
+      "max_position_usd": 2000,
+      "risk_level": "high",
+      "typical_entry": "pump.fun meme",
+      "avg_holding_hours": 24
+    },
+    {
+      "id": "kol_009",
+      "name": "HighOddsHunter-001",
+      "address": "C7ML4W7cegR8oBD3K2qeE5WmLgP2BGd8s81Sd78GZxN5",
+      "chain": "sol",
+      "style": "high_odds_hunter",
+      "score": 60.5,
+      "description": "高胜率猎人 - 专注高胜率信号",
+      "max_position_usd": 2500,
+      "risk_level": "medium",
+      "typical_entry": "pump.fun/主流",
+      "avg_holding_hours": 96
+    },
+    {
+      "id": "kol_010",
+      "name": "HighOddsHunter-002",
+      "address": "7KjC6pHMA3wjxnnTV5nGspGwTQm6TJjZTGLNi7wMWwo8",
+      "chain": "sol",
+      "style": "high_odds_hunter",
+      "score": 61.0,
+      "description": "高胜率猎人 - 667 SOL总买入，8个代币追踪",
+      "max_position_usd": 2500,
+      "risk_level": "medium",
+      "typical_entry": "pump.fun/主流",
+      "avg_holding_hours": 96
+    },
+    {
+      "id": "kol_011",
+      "name": "BlueChipHunter-001",
+      "address": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
+      "chain": "sol",
+      "style": "bluechip_player",
+      "score": 68.0,
+      "description": "蓝筹猎人 - 3353 SOL，16个代币，全能型",
+      "max_position_usd": 4000,
+      "risk_level": "medium",
+      "typical_entry": "所有类型",
+      "avg_holding_hours": 120
+    },
+    {
+      "id": "kol_012",
+      "name": "BlueChipHunter-002",
+      "address": "54Pz1e35z9uoFdnxtzjp7xZQoFiofqhdayQWBMN7dsuy",
+      "chain": "sol",
+      "style": "bluechip_player",
+      "score": 66.5,
+      "description": "蓝筹猎人 - 1709 SOL，16个代币，全能型",
+      "max_position_usd": 4000,
+      "risk_level": "medium",
+      "typical_entry": "所有类型",
+      "avg_holding_hours": 120
+    },
+    {
+      "id": "kol_013",
+      "name": "BNB-AlphaHunter",
+      "address": "0x18520f3c5228f2e4ce3505119580ca7484200350",
+      "chain": "bnb",
+      "style": "early_alpha_hunter",
+      "score": 71.1,
+      "description": "BNB链 Alpha猎人 - 分数最高71.1分",
+      "max_position_usd": 3000,
+      "risk_level": "medium",
+      "typical_entry": "BSC新币",
+      "avg_holding_hours": 96
+    }
+  ],
+  "styles": {
+    "diamond_hand": {
+      "name": "钻石手",
+      "description": "长期持有，稳定收益，风险较低",
+      "weight_in_consensus": 1.0,
+      "recommended_allocation_pct": 0.35
+    },
+    "early_alpha_hunter": {
+      "name": "早期猎人",
+      "description": "发现潜力币最早，收益最高但风险也高",
+      "weight_in_consensus": 1.2,
+      "recommended_allocation_pct": 0.25
+    },
+    "whale_player": {
+      "name": "鲸鱼玩家",
+      "description": "大资金操作，市场影响力大",
+      "weight_in_consensus": 1.3,
+      "recommended_allocation_pct": 0.30
+    },
+    "meme_sniper": {
+      "name": "Meme狙击手",
+      "description": "专门狙击Meme币，快进快出，高风险高回报",
+      "weight_in_consensus": 0.8,
+      "recommended_allocation_pct": 0.15
+    },
+    "high_odds_hunter": {
+      "name": "高胜率猎人",
+      "description": "专注高胜率信号，回调概率小",
+      "weight_in_consensus": 1.1,
+      "recommended_allocation_pct": 0.25
+    },
+    "bluechip_player": {
+      "name": "蓝筹猎人",
+      "description": "专注主流币种，资金安全为主",
+      "weight_in_consensus": 1.0,
+      "recommended_allocation_pct": 0.35
+    }
+  }
+}
